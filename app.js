@@ -6,6 +6,7 @@ const PRODUCTS = [
   { id: "fuente-vidrio", name: "Fuente de vidrio templado", description: "Ideal para hornear, servir y llevar a la mesa.", category: "Repostería", price: 16400, image: "products/fuente_vidrio_templado_16400.png", tag: "" },
   { id: "mate-acero", name: "Mate de acero", description: "Un compañero resistente para tu ritual de todos los días.", category: "Mate y Té", price: 16000, image: "products/mate_acero_16000.png", tag: "" },
   { id: "molde-pastelero", name: "Molde pastelero", description: "Para tortas caseras, budines y nuevas recetas.", category: "Repostería", price: 11000, image: "products/molde_pastelero_11000.png", tag: "" },
+  { id: "molinillo-cafe", name: "Molinillo de café", description: "Mole granos al momento para disfrutar un café más aromático.", category: "Café", price: 18600, image: "products/molinillo_cafe_18600.png", tag: "" },
   { id: "molinillo-pimienta", name: "Molinillo de pimienta", description: "Sumá pimienta recién molida a tus platos favoritos.", category: "Cocina", price: 14000, image: "products/molinillo_de_pimienta_14000.png", tag: "" },
   { id: "tamizador", name: "Tamizador", description: "Aireá la harina para lograr masas más livianas.", category: "Repostería", price: 12000, image: "products/tamizador_12000.png", tag: "ESENCIAL" },
   { id: "tazon-ceramica", name: "Tazón de cerámica", description: "Tu taza favorita para un café o té sin apuro.", category: "Café", price: 8400, image: "products/tazon_ceramica_8400.png", tag: "" },
