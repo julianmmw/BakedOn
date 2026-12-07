@@ -170,22 +170,7 @@ document.addEventListener("keydown", (event) => {
 
 document.querySelector("#send-order").addEventListener("click", () => {
   if (cart.size === 0) return;
-  const orderLines = [...cart.entries()].map(([id, quantity]) => {
-    const product = PRODUCTS.find((item) => item.id === id);
-    return `• ${product.name} x${quantity} — ${money.format(product.price * quantity)}`;
-  });
-  const subtotal = [...cart.entries()].reduce((total, [id, quantity]) => {
-    return total + PRODUCTS.find((item) => item.id === id).price * quantity;
-  }, 0);
-  const message = [
-    "¡Hola, BakedOn! Quiero consultar por este pedido:",
-    "",
-    ...orderLines,
-    "",
-    `Subtotal estimado: ${money.format(subtotal)}`,
-    "",
-    "¿Me confirman disponibilidad y opciones de entrega? Entiendo que el pago se coordina por este medio."
-  ].join("\n");
+  const message = "¡Hola, BakedOn! Quiero consultar por estos productos:";
   window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
 });
 
