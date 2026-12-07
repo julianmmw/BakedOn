@@ -1,13 +1,15 @@
-// Edit this catalog to replace the example products, images, categories, or prices.
+// Edit each product's name, description, image, category, or price here.
 const PRODUCTS = [
-  { id: "prensa", name: "Prensa francesa", category: "Café", price: 28900, image: "https://images.unsplash.com/photo-1517256673644-36ad11246d21?auto=format&fit=crop&w=700&q=80", tag: "FAVORITO" },
-  { id: "molinillo", name: "Molinillo manual", category: "Café", price: 34500, image: "https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=700&q=80", tag: "PARA EL RITUAL" },
-  { id: "jarra", name: "Jarra para latte", category: "Café", price: 19800, image: "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=700&q=80", tag: "NUEVO" },
-  { id: "balanza", name: "Balanza de cocina", category: "Cocina", price: 22400, image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=80", tag: "" },
-  { id: "batidor", name: "Batidor globo", category: "Repostería", price: 8900, image: "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=700&q=80", tag: "ESENCIAL" },
-  { id: "molde", name: "Molde para budín", category: "Repostería", price: 15900, image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80", tag: "" },
-  { id: "tabla", name: "Tabla de madera", category: "Cocina", price: 26700, image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80", tag: "HECHO PARA DURAR" },
-  { id: "espumadera", name: "Set de espátulas", category: "Repostería", price: 13200, image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=80", tag: "" }
+  { id: "cafetera-francesa", name: "Cafetera francesa", description: "Prepará un café intenso y aromático para compartir.", category: "Café", price: 16000, image: "products/cafetera_francesa_16000.png", tag: "FAVORITO" },
+  { id: "cafetera-italiana", name: "Cafetera italiana", description: "Un clásico simple para disfrutar espresso en casa.", category: "Café", price: 34000, image: "products/cafetera_italiana_34000.png", tag: "" },
+  { id: "frasco-vidrio", name: "Frasco de vidrio", description: "Guardá café, té o ingredientes siempre a mano.", category: "Cocina", price: 11600, image: "products/frasco_vidrio_11600.png", tag: "" },
+  { id: "fuente-vidrio", name: "Fuente de vidrio templado", description: "Ideal para hornear, servir y llevar a la mesa.", category: "Repostería", price: 16400, image: "products/fuente_vidrio_templado_16400.png", tag: "" },
+  { id: "mate-acero", name: "Mate de acero", description: "Un compañero resistente para tu ritual de todos los días.", category: "Mate y Té", price: 16000, image: "products/mate_acero_16000.png", tag: "" },
+  { id: "molde-pastelero", name: "Molde pastelero", description: "Para tortas caseras, budines y nuevas recetas.", category: "Repostería", price: 11000, image: "products/molde_pastelero_11000.png", tag: "" },
+  { id: "molinillo-pimienta", name: "Molinillo de pimienta", description: "Sumá pimienta recién molida a tus platos favoritos.", category: "Cocina", price: 14000, image: "products/molinillo_de_pimienta_14000.png", tag: "" },
+  { id: "tamizador", name: "Tamizador", description: "Aireá la harina para lograr masas más livianas.", category: "Repostería", price: 12000, image: "products/tamizador_12000.png", tag: "ESENCIAL" },
+  { id: "tazon-ceramica", name: "Tazón de cerámica", description: "Tu taza favorita para un café o té sin apuro.", category: "Café", price: 8400, image: "products/tazon_ceramica_8400.png", tag: "" },
+  { id: "tetera-vidrio", name: "Tetera de vidrio", description: "Prepará y serví tus infusiones con un toque especial.", category: "Mate y Té", price: 18000, image: "products/tetera_vidrio_18000.png", tag: "" }
 ];
 
 const WHATSAPP_NUMBER = "541141590433";
@@ -53,6 +55,7 @@ function renderProducts() {
         <div><h3>${product.name}</h3><p class="product-category">${product.category}</p></div>
         <span class="product-price">${money.format(product.price)}</span>
       </div>
+      <p class="product-description">${product.description}</p>
     </article>
   `).join("");
   document.querySelector("#empty-state").hidden = visibleProducts.length > 0;

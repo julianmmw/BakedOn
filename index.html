@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f7f4ed">
     <meta name="description" content="Herramientas lindas para café, cocina y todo lo que sale del horno. Conocé BakedOn y armá tu pedido por WhatsApp.">
-    <title>BakedOn — Cosas ricas empiezan acá</title>
+    <title>BakedOn — Las cosas ricas empiezan acá</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -13,13 +13,14 @@
     <script src="app.js" defer></script>
   </head>
   <body>
-    <div class="announcement">Un poquito más de amor en cada receta <span aria-hidden="true">✳</span> Pedidos directo por WhatsApp</div>
+    <div class="announcement">Un poco más de amor en cada momento <span aria-hidden="true">♡</span> Pedidos directo por WhatsApp</div>
     <header class="site-header">
       <a class="wordmark" href="#" aria-label="BakedOn, inicio">baked<span>on</span><i>.</i></a>
       <nav class="main-nav" aria-label="Navegación principal">
         <a href="#productos">La tienda</a>
         <a href="#colecciones">Colecciones</a>
         <a href="#nosotros">Nuestra cocina</a>
+        <a href="#regalos">Regalos</a>
       </nav>
       <button class="cart-button" id="open-cart" type="button" aria-label="Abrir carrito">
         <span class="cart-label">Mi pedido</span>
@@ -31,25 +32,23 @@
     <main>
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-mark">✳</span> Para quienes disfrutan el proceso</p>
+          <p class="eyebrow"><span class="eyebrow-mark">♡</span> Para quienes disfrutan el proceso</p>
           <h1 id="hero-title">Cosas ricas<br>empiezan <em>acá.</em></h1>
           <p class="hero-description">Herramientas lindas para tu ritual de café, tus recetas de siempre y todas las que todavía no probaste.</p>
           <a class="button button-dark" href="#productos">Encontrá tu próximo favorito <span aria-hidden="true">↗</span></a>
-          <div class="hero-note"><span class="note-doodle" aria-hidden="true">↘</span><span>Hecho para usar.<br>Hecho para disfrutar.</span></div>
         </div>
-        <div class="hero-art" role="img" aria-label="Mesa cálida con café y utensilios de cocina">
-          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=85" alt="Café recién preparado sobre una mesa de cocina">
-          <div class="hero-sticker"><span>good<br>things<br><i>inside</i></span><b>✳</b></div>
+        <div class="hero-art" role="img" aria-label="Jarra para latte y ocho tazas de café">
+          <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1400&q=85" alt="Jarra para latte y ocho tazas de café">
           <div class="image-caption">MOMENTOS SIMPLES, SABOR INOLVIDABLE.</div>
         </div>
-        <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
-        <span class="hero-sparkle sparkle-two" aria-hidden="true">✳</span>
+        <span class="hero-sparkle sparkle-one" aria-hidden="true">♡</span>
+        <span class="hero-sparkle sparkle-two" aria-hidden="true">♡</span>
       </section>
 
       <section class="benefits" aria-label="Ventajas de comprar en BakedOn">
-        <div><span class="benefit-icon">✳</span><span>Elegido con cariño</span></div>
-        <div><span class="benefit-icon">↗</span><span>Pedido simple por WhatsApp</span></div>
-        <div><span class="benefit-icon">♡</span><span>Sin pagos dentro del sitio</span></div>
+        <div><span class="benefit-icon">♡</span><span>Elegí lo indispensable para tu cocina</span></div>
+        <div><span class="benefit-icon">↗</span><span>Confirmá tu pedido por WhatsApp</span></div>
+        <div><span class="benefit-icon">♡</span><span>Lo pagás al recibir el envío, sin cargo adicional</span></div>
       </section>
 
       <section class="collection-section" id="colecciones">
@@ -70,6 +69,10 @@
             <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Cocina luminosa lista para preparar una receta">
             <span class="collection-index">03 / TODOS LOS DÍAS</span><span class="collection-name">La cocina <b>↗</b></span>
           </a>
+          <a class="collection-card collection-tea" href="#productos" data-category-link="Mate y Té">
+            <img src="products/tetera_vidrio_18000.png" alt="Tetera de vidrio con té servido">
+            <span class="collection-index">04 / UNA PAUSA</span><span class="collection-name">Mate y Té <b>↗</b></span>
+          </a>
         </div>
       </section>
 
@@ -80,18 +83,57 @@
         </div>
         <div class="filter-row" id="category-filters" aria-label="Filtrar productos"></div>
         <div class="product-grid" id="product-grid" aria-live="polite"></div>
-        <p class="empty-state" id="empty-state" hidden>No encontramos productos con esa búsqueda. Probá con otra palabra ✳</p>
+        <p class="empty-state" id="empty-state" hidden>No encontramos productos con esa búsqueda. Probá con otra palabra ♡</p>
         <p class="catalog-note">Precios de referencia en pesos argentinos. Confirmamos disponibilidad y total por WhatsApp.</p>
+      </section>
+
+      <section class="recipe-section" id="recetas" aria-labelledby="recipe-title">
+        <div class="recipe-copy">
+          <p class="eyebrow"><span class="eyebrow-mark">♡</span> Un clásico para compartir</p>
+          <h2 id="recipe-title">Bollos nórdicos de canela <em>y cardamomo.</em></h2>
+          <p>Inspirados en los kanelbullar escandinavos: suaves, aromáticos y perfectos para acompañar una taza de café.</p>
+          <h3>Ingredientes</h3>
+          <ul class="recipe-ingredients">
+            <li>Harina, leche, levadura, manteca y azúcar</li>
+            <li>Cardamomo y canela</li>
+            <li>Almendras y nueces picadas</li>
+          </ul>
+          <p class="recipe-note">Dejá levar la masa, rellená con manteca, azúcar y especias, cortá en tiras, trenzalas y enrollá para formar un bollo, cubrí con los frutos secos y horneá hasta dorar.</p>
+        </div>
+        <div class="recipe-image">
+          <img src="products/Kanelbullar-Swedish.jpg" alt="Rollos suecos de canela recién horneados" loading="lazy">
+        </div>
+      </section>
+
+      <section class="gift-section" id="regalos" aria-labelledby="gift-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">Detalles para compartir</p><h2 id="gift-title">Regalos para disfrutar <em>en casa.</em></h2></div>
+          <a class="text-link" href="#productos">Ver productos <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="gift-grid">
+          <article class="gift-card">
+            <p class="eyebrow">Combo 01</p>
+            <h3>Una pausa en buena compañía</h3>
+            <p>2 tazones de cerámica + 1 frasco de vidrio + 1 tetera de vidrio</p>
+            <strong>$ 34.000</strong>
+          </article>
+          <article class="gift-card">
+            <p class="eyebrow">Combo 02</p>
+            <h3>Un ritual de café para regalar</h3>
+            <p>2 tazas de cerámica + 1 frasco de vidrio + 1 cafetera francesa</p>
+            <strong>$ 42.000</strong>
+          </article>
+        </div>
       </section>
 
       <section class="manifesto" id="nosotros">
         <div class="manifesto-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=85" alt="Pan y pastelería casera recién hechos"></div>
         <div class="manifesto-copy">
-          <p class="eyebrow"><span class="eyebrow-mark">✳</span> Una cocina se hace de momentos</p>
+          <p class="eyebrow"><span class="eyebrow-mark">♡</span> Una cocina se hace de momentos</p>
           <h2>El ingrediente<br>secreto es <em>disfrutar.</em></h2>
           <p>Creemos en el café sin apuro, en compartir algo recién salido del horno y en esas herramientas que hacen que quieras volver a la cocina.</p>
           <a class="text-link" href="#productos">Elegí algo para tu cocina <span aria-hidden="true">↗</span></a>
-          <span class="manifesto-stamp" aria-hidden="true">BAKED<br>WITH<br>LOVE <b>♡</b></span>
+          <span class="manifesto-stamp" aria-hidden="true">BAKED<br>WITH<br>LOVE</span>
         </div>
       </section>
       <section class="closing-banner"><p>Tu próxima receta favorita te está esperando.</p><a href="#productos">Vamos a encontrarla <span aria-hidden="true">↗</span></a></section>
@@ -99,15 +141,15 @@
 
     <footer class="site-footer">
       <a class="wordmark footer-wordmark" href="#">baked<span>on</span><i>.</i></a>
-      <p>Hecho con cariño, para tu cocina.</p>
-      <span>© 2026 BakedOn · Buenos Aires, Argentina</span>
+      <p>Café tostado artesanal y mucho más para compartir!</p>
+      <span>© 2026 BakedOn · Argentina</span>
     </footer>
 
     <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
     <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true">
       <div class="drawer-header"><div><p class="eyebrow">Un buen comienzo</p><h2 id="cart-title">Tu pedido<span>.</span></h2></div><button class="close-drawer" id="close-cart" type="button" aria-label="Cerrar carrito">×</button></div>
       <div class="cart-items" id="cart-items"></div>
-      <div class="cart-empty" id="cart-empty"><span>✳</span><p>Todavía no hay nada por acá.</p><button class="text-link" id="keep-shopping" type="button">Volver a la tienda ↗</button></div>
+      <div class="cart-empty" id="cart-empty"><span>♡</span><p>Todavía no hay nada por acá.</p><button class="text-link" id="keep-shopping" type="button">Volver a la tienda ↗</button></div>
       <div class="drawer-footer" id="drawer-footer">
         <div class="cart-subtotal"><span>Subtotal estimado</span><strong id="cart-subtotal">$0</strong></div>
         <p>El pago no se realiza en esta web. Confirmamos el pedido y los detalles por WhatsApp.</p>
