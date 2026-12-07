@@ -1,27 +1,27 @@
-// Edit each product's name, description, image, category, or price here.
+// Edit each product's name, description, image, categories, or price here.
 const PRODUCTS = [
-  { id: "cafetera-francesa", name: "Cafetera francesa", description: "Prepará un café intenso y aromático para compartir.", category: "Café", price: 16000, image: "products/cafetera_francesa_16000.png", tag: "FAVORITO" },
-  { id: "cafetera-italiana", name: "Cafetera italiana", description: "Un clásico simple para disfrutar espresso en casa.", category: "Café", price: 34000, image: "products/cafetera_italiana_34000.png", tag: "" },
-  { id: "frasco-vidrio", name: "Frasco de vidrio", description: "Guardá café, té o ingredientes siempre a mano.", category: "Cocina", price: 11600, image: "products/frasco_vidrio_11600.png", tag: "" },
-  { id: "fuente-vidrio", name: "Fuente de vidrio templado", description: "Ideal para hornear, servir y llevar a la mesa.", category: "Repostería", price: 16400, image: "products/fuente_vidrio_templado_16400.png", tag: "" },
-  { id: "mate-acero", name: "Mate de acero", description: "Un compañero resistente para tu ritual de todos los días.", category: "Mate y Té", price: 16000, image: "products/mate_acero_16000.png", tag: "" },
-  { id: "molde-pastelero", name: "Molde pastelero", description: "Para tortas caseras, budines y nuevas recetas.", category: "Repostería", price: 11000, image: "products/molde_pastelero_11000.png", tag: "" },
-  { id: "molinillo-cafe", name: "Molinillo de café", description: "Mole granos al momento para disfrutar un café más aromático.", category: "Café", price: 18600, image: "products/molinillo_cafe_18600.png", tag: "" },
-  { id: "molinillo-pimienta", name: "Molinillo de pimienta", description: "Sumá pimienta recién molida a tus platos favoritos.", category: "Cocina", price: 14000, image: "products/molinillo_de_pimienta_14000.png", tag: "" },
-  { id: "tamizador", name: "Tamizador", description: "Aireá la harina para lograr masas más livianas.", category: "Repostería", price: 12000, image: "products/tamizador_12000.png", tag: "ESENCIAL" },
-  { id: "tazon-ceramica", name: "Tazón de cerámica", description: "Tu taza favorita para un café o té sin apuro.", category: "Café", price: 8400, image: "products/tazon_ceramica_8400.png", tag: "" },
-  { id: "tetera-vidrio", name: "Tetera de vidrio", description: "Prepará y serví tus infusiones con un toque especial.", category: "Mate y Té", price: 18000, image: "products/tetera_vidrio_18000.png", tag: "" },
-  { id: "bombilla-alpaca", name: "Bombilla de alpaca", description: "Una bombilla de alpaca para acompañar tus mates.", category: "Mate y Té", price: 24200, image: "products/bombilla_alpaca_24200.png", tag: "" },
-  { id: "espatula-acero", name: "Espátula de acero", description: "Dale vuelta a tus preparaciones con esta espátula resistente.", category: "Cocina", price: 16800, image: "products/espatula_acero_16800.png", tag: "" },
-  { id: "jarra-barista-350", name: "Jarra barista 350 ml", description: "Medí y texturizá leche para preparar lattes y cappuccinos.", category: "Café", price: 21000, image: "products/jarra_barista_350ml_21000.png", tag: "" },
-  { id: "jarra-barista-600", name: "Jarra barista 600 ml", description: "Más capacidad para espumar leche y preparar café con leche.", category: "Café", price: 24000, image: "products/jarra_barista_600ml_24000.png", tag: "" },
-  { id: "platito-bambu", name: "Platito de bambú", description: "Una base natural para acompañar tus tazas de café o té.", category: "Café", price: 4400, image: "products/platito_bambu_4400.png", tag: "" },
-  { id: "plato-vidrio-durax", name: "Platito de vidrio Café Durax", description: "El platito justo para servir un café con estilo.", category: "Café", price: 4200, image: "products/plato_vidrio_cafe_durax_4200.png", tag: "" },
-  { id: "sarten-hierro", name: "Sartén de hierro", description: "Retiene el calor para cocinar y servir tus platos favoritos.", category: "Cocina", price: 16800, image: "products/sarten_hierro_16800.png", tag: "" },
-  { id: "taza-doble-vidrio", name: "Taza de doble vidrio", description: "Diseñada para disfrutar tus bebidas calientes con comodidad.", category: "Café", price: 6400, image: "products/taza_doble_vidrio_6400.png", tag: "" },
-  { id: "taza-vidrio-tango", name: "Taza de vidrio Café Tango", description: "Una taza de vidrio para disfrutar tu café de todos los días.", category: "Café", price: 4800, image: "products/taza_vidrio_cafe_tango_4800.png", tag: "" },
-  { id: "taza-plato-tango", name: "Taza y plato de vidrio Café Tango", description: "Un set de taza y platito para acompañar tu pausa de café.", category: "Café", price: 6800, image: "products/taza_y_plato_vidrio_cafe_tango_6800.png", tag: "" },
-  { id: "termo-cebador", name: "Termo cebador de 1 litro", description: "Mantené el agua caliente a mano para cebar mate.", category: "Mate y Té", price: 28200, image: "products/termo_cebador_litro_28200.png", tag: "" }
+  { id: "cafetera-francesa", name: "Cafetera francesa", description: "Prepará un café intenso y aromático para compartir.", categories: ["Café"], price: 16000, image: "products/cafetera_francesa_16000.png", tag: "FAVORITO" },
+  { id: "cafetera-italiana", name: "Cafetera italiana", description: "Un clásico simple para disfrutar espresso en casa.", categories: ["Café"], price: 34000, image: "products/cafetera_italiana_34000.png", tag: "" },
+  { id: "frasco-vidrio", name: "Frasco de vidrio", description: "Guardá café, té o ingredientes siempre a mano.", categories: ["Cocina"], price: 11600, image: "products/frasco_vidrio_11600.png", tag: "" },
+  { id: "fuente-vidrio", name: "Fuente de vidrio templado", description: "Ideal para hornear, servir y llevar a la mesa.", categories: ["Repostería"], price: 16400, image: "products/fuente_vidrio_templado_16400.png", tag: "" },
+  { id: "mate-acero", name: "Mate de acero", description: "Un compañero resistente para tu ritual de todos los días.", categories: ["Mate y Té"], price: 16000, image: "products/mate_acero_16000.png", tag: "" },
+  { id: "molde-pastelero", name: "Molde pastelero", description: "Para tortas caseras, budines y nuevas recetas.", categories: ["Repostería"], price: 11000, image: "products/molde_pastelero_11000.png", tag: "" },
+  { id: "molinillo-cafe", name: "Molinillo de café", description: "Mole granos al momento para disfrutar un café más aromático.", categories: ["Café"], price: 18600, image: "products/molinillo_cafe_18600.png", tag: "" },
+  { id: "molinillo-pimienta", name: "Molinillo de pimienta", description: "Sumá pimienta recién molida a tus platos favoritos.", categories: ["Cocina"], price: 14000, image: "products/molinillo_de_pimienta_14000.png", tag: "" },
+  { id: "tamizador", name: "Tamizador", description: "Aireá la harina para lograr masas más livianas.", categories: ["Repostería"], price: 12000, image: "products/tamizador_12000.png", tag: "ESENCIAL" },
+  { id: "tazon-ceramica", name: "Tazón de cerámica", description: "Tu taza favorita para un café o té sin apuro.", categories: ["Café", "Mate y Té"], price: 8400, image: "products/tazon_ceramica_8400.png", tag: "" },
+  { id: "tetera-vidrio", name: "Tetera de vidrio", description: "Prepará y serví tus infusiones con un toque especial.", categories: ["Mate y Té"], price: 18000, image: "products/tetera_vidrio_18000.png", tag: "" },
+  { id: "bombilla-alpaca", name: "Bombilla de alpaca", description: "Una bombilla de alpaca para acompañar tus mates.", categories: ["Mate y Té"], price: 24200, image: "products/bombilla_alpaca_24200.png", tag: "" },
+  { id: "espatula-acero", name: "Espátula de acero", description: "Dale vuelta a tus preparaciones con esta espátula resistente.", categories: ["Cocina"], price: 16800, image: "products/espatula_acero_16800.png", tag: "" },
+  { id: "jarra-barista-350", name: "Jarra barista 350 ml", description: "Medí y texturizá leche para preparar lattes y cappuccinos.", categories: ["Café"], price: 21000, image: "products/jarra_barista_350ml_21000.png", tag: "" },
+  { id: "jarra-barista-600", name: "Jarra barista 600 ml", description: "Más capacidad para espumar leche y preparar café con leche.", categories: ["Café"], price: 24000, image: "products/jarra_barista_600ml_24000.png", tag: "" },
+  { id: "platito-bambu", name: "Platito de bambú", description: "Una base natural para acompañar tus tazas de café o té.", categories: ["Café"], price: 4400, image: "products/platito_bambu_4400.png", tag: "" },
+  { id: "plato-vidrio-durax", name: "Platito de vidrio Café Durax", description: "El platito justo para servir un café con estilo.", categories: ["Café"], price: 4200, image: "products/plato_vidrio_cafe_durax_4200.png", tag: "" },
+  { id: "sarten-hierro", name: "Sartén de hierro", description: "Retiene el calor para cocinar y servir tus platos favoritos.", categories: ["Cocina"], price: 16800, image: "products/sarten_hierro_16800.png", tag: "" },
+  { id: "taza-doble-vidrio", name: "Taza de doble vidrio", description: "Diseñada para disfrutar tus bebidas calientes con comodidad.", categories: ["Café"], price: 6400, image: "products/taza_doble_vidrio_6400.png", tag: "" },
+  { id: "taza-vidrio-tango", name: "Taza de vidrio Café Tango", description: "Una taza de vidrio para disfrutar tu café de todos los días.", categories: ["Café"], price: 4800, image: "products/taza_vidrio_cafe_tango_4800.png", tag: "" },
+  { id: "taza-plato-tango", name: "Taza y plato de vidrio Café Tango", description: "Un set de taza y platito para acompañar tu pausa de café.", categories: ["Café"], price: 6800, image: "products/taza_y_plato_vidrio_cafe_tango_6800.png", tag: "" },
+  { id: "termo-cebador", name: "Termo cebador de 1 litro", description: "Mantené el agua caliente a mano para cebar mate.", categories: ["Mate y Té"], price: 28200, image: "products/termo_cebador_litro_28200.png", tag: "" }
 ];
 
 const WHATSAPP_NUMBER = "541141590433";
@@ -40,7 +40,7 @@ const cartEmpty = document.querySelector("#cart-empty");
 const drawerFooter = document.querySelector("#drawer-footer");
 
 function renderFilters() {
-  const categories = ["Todo", ...new Set(PRODUCTS.map((product) => product.category))];
+  const categories = ["Todo", ...new Set(PRODUCTS.flatMap((product) => product.categories))];
   categoryFilters.innerHTML = categories.map((category) => `
     <button class="filter-chip${category === activeCategory ? " active" : ""}" type="button" data-category="${category}" aria-pressed="${category === activeCategory}">
       ${category}
@@ -51,8 +51,8 @@ function renderFilters() {
 function renderProducts() {
   const query = searchInput.value.trim().toLocaleLowerCase("es");
   const visibleProducts = PRODUCTS.filter((product) => {
-    const matchesCategory = activeCategory === "Todo" || product.category === activeCategory;
-    const matchesSearch = `${product.name} ${product.category}`.toLocaleLowerCase("es").includes(query);
+    const matchesCategory = activeCategory === "Todo" || product.categories.includes(activeCategory);
+    const matchesSearch = `${product.name} ${product.categories.join(" ")}`.toLocaleLowerCase("es").includes(query);
     return matchesCategory && matchesSearch;
   });
 
@@ -64,7 +64,7 @@ function renderProducts() {
         <button class="add-product" type="button" data-add="${product.id}" aria-label="Agregar ${product.name} al pedido">+</button>
       </div>
       <div class="product-info">
-        <div><h3>${product.name}</h3><p class="product-category">${product.category}</p></div>
+        <div><h3>${product.name}</h3><p class="product-category">${product.categories.join(", ")}</p></div>
         <span class="product-price">${money.format(product.price)}</span>
       </div>
       <p class="product-description">${product.description}</p>
