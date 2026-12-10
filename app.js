@@ -1,7 +1,7 @@
 // Edit each product's name, description, image, categories, or price here.
 const PRODUCTS = [
   { id: "balanza-wadfow", name: "Balanza digital Wadfow", description: "Pesá tus ingredientes con precisión de 1 g y hasta 5 kg.", categories: ["Cocina", "Repostería"], price: 26400, image: "products/balanza_wadfow_26400.png", tag: "" },
-  { id: "cafetera-francesa", name: "Cafetera francesa", description: "Prepará un café intenso o conseguí la espuma para un buen cortado.", categories: ["Café"], price: 16000, image: "products/cafetera_francesa_16000.png", tag: "FAVORITO" },
+  { id: "cafetera-francesa", name: "Cafetera francesa", description: "Prepará un café intenso y usalo como espumador para un buen cortado.", categories: ["Café"], price: 16000, image: "products/cafetera_francesa_16000.png", tag: "FAVORITO" },
   { id: "cafetera-italiana", name: "Cafetera italiana", description: "Un clásico simple para disfrutar un espresso equilibrado.", categories: ["Café"], price: 34000, image: "products/cafetera_italiana_34000.png", tag: "" },
   { id: "frasco-vidrio", name: "Frasco de vidrio", description: "Guardá café, té o ingredientes siempre a mano.", categories: ["Cocina"], price: 11600, image: "products/frasco_vidrio_11600.png", tag: "" },
   { id: "fuente-vidrio", name: "Fuente de vidrio templado", description: "Ideal para hornear budines y llevarlos directo a la mesa.", categories: ["Repostería"], price: 16400, image: "products/fuente_vidrio_templado_16400.png", tag: "" },
@@ -26,9 +26,21 @@ const PRODUCTS = [
   { id: "termo-cebador", name: "Termo cebador de 1 litro", description: "Mantené el agua caliente a mano para preparar infusiones o cebar mate.", categories: ["Mate y Té"], price: 28200, image: "products/termo_cebador_litro_28200.png", tag: "" }
 ];
 
+const COMBOS = [
+  { id: "combo-01", name: "Una pausa en buena compañía", price: 34000, image: "products/tazon_ceramica_8400.png" },
+  { id: "combo-02", name: "Un ritual de café para regalar", price: 42000, image: "products/taza_y_plato_vidrio_cafe_tango_6800.png" },
+  { id: "combo-03", name: "Un set para el café de todos los días", price: 32000, image: "products/taza_doble_vidrio_6400.png" },
+  { id: "combo-04", name: "Todo listo para hornear", price: 44000, image: "products/fuente_vidrio_templado_16400.png" },
+  { id: "combo-05", name: "Un mate bien preparado", price: 40000, image: "products/mate_acero_16000.png" },
+  { id: "combo-06", name: "Un café con leche perfecto", price: 54000, image: "products/cafetera_italiana_34000.png" },
+  { id: "combo-07", name: "Prensa y jarra para filtrar, espumar y servir", price: 36000, image: "products/cafetera_francesa_16000.png" },
+  { id: "combo-08", name: "Para cocinar con buen sabor", price: 28400, image: "products/sarten_hierro_16800.png" }
+];
+
 const WHATSAPP_NUMBER = "541141590433";
 const money = new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 });
 const cart = new Map();
+const CART_CATALOG = new Map([...PRODUCTS, ...COMBOS].map((item) => [item.id, item]));
 let activeCategory = "Todo";
 let toastTimer;
 
@@ -75,32 +87,44 @@ function renderProducts() {
   document.querySelector("#empty-state").hidden = visibleProducts.length > 0;
 }
 
+function getCartItem(id) {
+  const item = CART_CATALOG.get(id);
+  if (!item) throw new Error(`Unknown cart item: ${id}`);
+  return item;
+}
+
+function addToCart(item) {
+  cart.set(item.id, (cart.get(item.id) || 0) + 1);
+  updateCart();
+  showToast(`${item.name} se agregó a tu pedido`);
+}
+
 function updateCart() {
   const lines = [...cart.entries()];
   const count = lines.reduce((total, [, quantity]) => total + quantity, 0);
   const subtotal = lines.reduce((total, [id, quantity]) => {
-    const product = PRODUCTS.find((item) => item.id === id);
-    return total + product.price * quantity;
+    const item = getCartItem(id);
+    return total + item.price * quantity;
   }, 0);
 
   document.querySelector("#cart-count").textContent = count;
   document.querySelector("#cart-count").setAttribute("aria-label", `${count} productos en el pedido`);
   document.querySelector("#cart-subtotal").textContent = money.format(subtotal);
   cartItems.innerHTML = lines.map(([id, quantity]) => {
-    const product = PRODUCTS.find((item) => item.id === id);
+    const item = getCartItem(id);
     return `
       <article class="cart-line">
-        <img src="${product.image}" alt="">
+        <img src="${item.image}" alt="">
         <div>
-          <h3>${product.name}</h3>
-          <p>${money.format(product.price)} c/u</p>
-          <div class="quantity-control" aria-label="Cantidad de ${product.name}">
+          <h3>${item.name}</h3>
+          <p>${money.format(item.price)} c/u</p>
+          <div class="quantity-control" aria-label="Cantidad de ${item.name}">
             <button type="button" data-change="${id}" data-delta="-1" aria-label="Quitar una unidad">−</button>
             <span>${quantity}</span>
             <button type="button" data-change="${id}" data-delta="1" aria-label="Agregar una unidad">+</button>
           </div>
         </div>
-        <strong class="cart-line-total">${money.format(product.price * quantity)}</strong>
+        <strong class="cart-line-total">${money.format(item.price * quantity)}</strong>
       </article>
     `;
   }).join("");
@@ -146,10 +170,13 @@ searchInput.addEventListener("input", renderProducts);
 productGrid.addEventListener("click", (event) => {
   const button = event.target.closest("[data-add]");
   if (!button) return;
-  const product = PRODUCTS.find((item) => item.id === button.dataset.add);
-  cart.set(product.id, (cart.get(product.id) || 0) + 1);
-  updateCart();
-  showToast(`${product.name} se agregó a tu pedido`);
+  addToCart(getCartItem(button.dataset.add));
+});
+
+document.querySelector(".gift-grid").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-add-combo]");
+  if (!button) return;
+  addToCart(getCartItem(button.dataset.addCombo));
 });
 
 cartItems.addEventListener("click", (event) => {
@@ -173,10 +200,10 @@ document.addEventListener("keydown", (event) => {
 document.querySelector("#send-order").addEventListener("click", () => {
   if (cart.size === 0) return;
   const order = [...cart.entries()].map(([id, quantity]) => {
-    const product = PRODUCTS.find((item) => item.id === id);
-    const lineTotal = product.price * quantity;
+    const item = getCartItem(id);
+    const lineTotal = item.price * quantity;
     return {
-      message: `${quantity} x ${product.name} — ${money.format(lineTotal)}`,
+      message: `${quantity} x ${item.name} — ${money.format(lineTotal)}`,
       lineTotal
     };
   });

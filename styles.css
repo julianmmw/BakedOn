@@ -83,8 +83,8 @@ h1 em, h2 em { color: var(--orange); font-weight: 500; }
 .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s; }
 .product-card:hover .product-image img { transform: scale(1.045); }
 .product-tag { position: absolute; top: 10px; left: 10px; padding: 6px 8px; background: var(--paper); font-size: 9px; letter-spacing: .05em; }
-.add-product { position: absolute; right: 10px; bottom: 10px; width: 35px; height: 35px; border: 0; border-radius: 50%; background: var(--paper); font-size: 20px; cursor: pointer; transition: background .2s,color .2s,transform .2s; }
-.add-product:hover { background: var(--orange); color: white; transform: rotate(90deg); }
+.add-product { position: absolute; right: 10px; bottom: 10px; display: grid; place-items: center; width: 35px; height: 35px; padding: 0; border: 0; border-radius: 50%; background: var(--paper); font-size: 20px; line-height: 1; cursor: pointer; transition: background .2s,color .2s,transform .2s; }
+.add-product:hover { background: var(--orange); color: white; transform: scale(1.05); }
 .product-info { display: flex; justify-content: space-between; gap: 6px; align-items: start; padding: 12px 1px 0; }
 .product-info h3 { margin: 0 0 5px; font-family: var(--serif); font-size: 16px; font-weight: 500; }
 .product-category { margin: 0; color: var(--muted); font-size: 10px; }
@@ -108,6 +108,10 @@ h1 em, h2 em { color: var(--orange); font-weight: 500; }
 .gift-card h3 { margin: 0 0 10px; font-family: var(--serif); font-size: 23px; font-weight: 500; }
 .gift-card > p:not(.eyebrow) { max-width: 420px; margin: 0 0 18px; color: var(--muted); font-size: 13px; line-height: 1.6; }
 .gift-card strong { font-family: var(--serif); font-size: 22px; font-weight: 600; }
+.gift-card-footer { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.gift-products { display: flex; flex: 1; flex-wrap: wrap; gap: 7px; min-width: 0; }
+.gift-products img { flex: 0 0 48px; width: 48px; height: 48px; padding: 3px; border: 1px solid var(--line); background: #fff; object-fit: contain; }
+.combo-add { position: static; flex: 0 0 auto; }
 .manifesto { background: #ece5d8; display: grid; grid-template-columns: 1fr 1fr; min-height: 440px; }
 .manifesto-image { min-height: 440px; overflow: hidden; }
 .manifesto-image img { width: 100%; height: 100%; object-fit: cover; }
@@ -115,7 +119,7 @@ h1 em, h2 em { color: var(--orange); font-weight: 500; }
 .manifesto-copy .eyebrow { margin-bottom: 20px; }
 .manifesto-copy h2 { font-size: clamp(36px,4vw,52px); }
 .manifesto-copy > p:not(.eyebrow) { max-width: 350px; margin: 20px 0 25px; color: var(--muted); font-size: 12px; line-height: 1.9; }
-.manifesto-stamp { position: absolute; right: 9%; bottom: 35px; width: 80px; height: 80px; display: grid; place-items: center; border: 1px solid rgba(41,42,35,.35); border-radius: 50%; color: #6d6a5e; font-size: 9px; font-weight: 700; line-height: 1.25; letter-spacing: .08em; text-align: center; transform: rotate(10deg); }
+.manifesto-stamp { position: absolute; right: 40%; bottom: 35px; width: 80px; height: 80px; display: grid; place-items: center; border: 1px solid rgba(41,42,35,.35); border-radius: 50%; color: #6d6a5e; font-size: 9px; font-weight: 700; line-height: 1.25; letter-spacing: .08em; text-align: center; transform: rotate(10deg); }
 .closing-banner { background: var(--orange); color: white; padding: 24px 9.2%; display: flex; justify-content: space-between; align-items: center; }
 .closing-banner p { margin: 0; font-family: var(--serif); font-size: 20px; }
 .closing-banner a { font-size: 11px; font-weight: 600; }
@@ -155,6 +159,7 @@ h1 em, h2 em { color: var(--orange); font-weight: 500; }
 body.drawer-open { overflow: hidden; }
 
 @media (min-width: 1500px) { .hero, .site-header { padding-left: max(7.3%, calc((100% - 1280px)/2)); padding-right: max(7.3%, calc((100% - 1280px)/2)); }.collection-section,.products-section,.recipe-section,.gift-section,.closing-banner,.site-footer { padding-left: max(9.2%, calc((100% - 1160px)/2)); padding-right: max(9.2%, calc((100% - 1160px)/2)); } }
+@media (max-width: 1100px) { .manifesto-stamp { right: 30%; } }
 @media (max-width: 800px) {
   .site-header { padding: 0 5%; height: 68px; }.main-nav { gap: 17px; margin-left: 0; }.main-nav a { font-size: 11px; }
   .hero { padding: 42px 6% 45px; grid-template-columns: .9fr 1fr; gap: 3%; min-height: 490px; }.hero-copy { padding-left: 0; }.hero h1 { font-size: clamp(48px,8vw,68px); }.hero-art { height: 360px; margin-right: 0; }
@@ -162,7 +167,7 @@ body.drawer-open { overflow: hidden; }
   .product-grid { grid-template-columns: repeat(2,1fr); gap: 24px 14px; }.product-image { height: clamp(210px,38vw,320px); }
   .recipe-section,.gift-section { padding-left: 6%; padding-right: 6%; }.recipe-section { gap: 5%; }.recipe-image { height: 340px; }
   .closing-banner,.site-footer { padding-left: 6%; padding-right: 6%; }
-  .manifesto-copy { padding: 40px 8%; }.manifesto-stamp { bottom: 15px; right: 8%; }
+  .manifesto-copy { padding: 40px 8%; }.manifesto-stamp { bottom: 15px; right: 26%; }
 }
 @media (min-width: 561px) and (max-width: 640px) {
   .main-nav { gap: 11px; }
@@ -175,7 +180,7 @@ body.drawer-open { overflow: hidden; }
   .collection-section,.products-section { padding: 66px 6% 12px; }.section-heading { align-items: end; gap: 10px; }.section-heading h2 { font-size: 34px; }.section-heading > .text-link { white-space: nowrap; padding-bottom: 5px; font-size: 10px; }.collection-grid { gap: 9px; }.collection-card { height: 184px; }.collection-index { bottom: 46px; left: 9px; font-size: 7px; }.collection-name { bottom: 13px; left: 9px; right: 7px; font-size: 14px; }.collection-name b { font-size: 11px; }
   .products-section { padding-top: 73px; padding-bottom: 65px; }.products-heading { align-items: start; flex-direction: column; margin-bottom: 17px; }.products-heading .search-box { width: 100%; }.filter-row { gap: 6px; }.filter-chip { padding: 7px 11px; font-size: 9px; }.product-grid { gap: 21px 10px; }.product-image { height: 43vw; max-height: 245px; min-height: 155px; }.product-tag { top: 7px; left: 7px; font-size: 8px; }.add-product { right: 7px; bottom: 7px; width: 30px; height: 30px; font-size: 18px; }.product-info { flex-direction: column; padding-top: 9px; gap: 5px; }.product-info h3 { font-size: 15px; }.product-price { font-size: 11px; }.product-description { font-size: 11px; }.catalog-note { font-size: 9px; line-height: 1.6; }
   .recipe-section { grid-template-columns: 1fr; gap: 25px; padding-top: 60px; padding-bottom: 60px; }.recipe-image { height: 240px; }.gift-section { padding-top: 62px; padding-bottom: 62px; }.gift-grid { grid-template-columns: 1fr; gap: 12px; }.gift-card { min-height: 0; padding: 22px; }
-  .manifesto { grid-template-columns: 1fr; }.manifesto-image { min-height: 240px; height: 240px; }.manifesto-copy { padding: 42px 6% 55px; }.manifesto-copy h2 { font-size: 42px; }.manifesto-stamp { bottom: 22px; right: 6%; width: 68px; height: 68px; }
+  .manifesto { grid-template-columns: 1fr; }.manifesto-image { min-height: 240px; height: 240px; }.manifesto-copy { padding: 42px 6% 55px; }.manifesto-copy h2 { font-size: 42px; }.manifesto-stamp { bottom: 22px; right: 22%; width: 68px; height: 68px; }
   .closing-banner { padding: 18px 6%; gap: 12px; }.closing-banner p { max-width: 210px; font-size: 16px; }.closing-banner a { max-width: 120px; font-size: 10px; line-height: 1.5; }.site-footer { padding: 22px 6%; gap: 10px; flex-wrap: wrap; }.site-footer p { display: none; }.site-footer > span { font-size: 9px; }.cart-drawer { padding: 24px 20px 20px; }
 }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
