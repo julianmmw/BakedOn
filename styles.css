@@ -110,7 +110,7 @@ h1 em, h2 em { color: var(--orange); font-weight: 500; }
 .gift-card strong { font-family: var(--serif); font-size: 22px; font-weight: 600; }
 .gift-card-footer { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
 .gift-products { display: flex; flex: 1; flex-wrap: wrap; gap: 7px; min-width: 0; }
-.gift-products img { flex: 0 0 48px; width: 48px; height: 48px; padding: 3px; border: 1px solid var(--line); background: #fff; object-fit: contain; }
+.gift-products img { flex: 0 0 48px; width: 48px; height: 48px; max-width: 48px; max-height: 48px; padding: 3px; border: 1px solid var(--line); background: #fff; object-fit: contain; }
 .combo-add { position: static; flex: 0 0 auto; }
 .manifesto { background: #ece5d8; display: grid; grid-template-columns: 1fr 1fr; min-height: 440px; }
 .manifesto-image { min-height: 440px; overflow: hidden; }
