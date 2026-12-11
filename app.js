@@ -71,7 +71,7 @@ function renderProducts() {
   });
 
   productGrid.innerHTML = visibleProducts.map((product) => `
-    <article class="product-card">
+    <article class="product-card" data-product-id="${product.id}">
       <div class="product-image">
         <img src="${product.image}" alt="${product.name}" loading="lazy">
         ${product.tag ? `<span class="product-tag">${product.tag}</span>` : ""}
