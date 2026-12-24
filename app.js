@@ -1,15 +1,18 @@
 // Edit each product's name, description, image, categories, or price here.
 const PRODUCTS = [
+  { id: "asian-tea-pot-hario", name: "Tetera Hario para té", description: "Prepará y serví tus infusiones con esta tetera Hario.", categories: ["Mate y Té"], price: 58000, image: "products/asian_tea_pot_hario_58000.png", tag: "" },
   { id: "balanza-wadfow", name: "Balanza digital Wadfow", description: "Pesá tus ingredientes con precisión de 1 g y hasta 5 kg.", categories: ["Cocina", "Repostería"], price: 26400, image: "products/balanza_wadfow_26400.png", tag: "" },
   { id: "cafetera-francesa", name: "Cafetera francesa", description: "Prepará un café intenso y usalo como espumador para un buen cortado.", categories: ["Café"], price: 16000, image: "products/cafetera_francesa_16000.png", tag: "FAVORITO" },
   { id: "cafetera-italiana", name: "Cafetera italiana", description: "Un clásico simple para disfrutar un espresso equilibrado.", categories: ["Café"], price: 34000, image: "products/cafetera_italiana_34000.png", tag: "" },
   { id: "frasco-vidrio", name: "Frasco de vidrio", description: "Guardá café, té o ingredientes siempre a mano.", categories: ["Cocina"], price: 11600, image: "products/frasco_vidrio_11600.png", tag: "" },
   { id: "fuente-vidrio", name: "Fuente de vidrio templado", description: "Ideal para hornear budines y llevarlos directo a la mesa.", categories: ["Repostería"], price: 16400, image: "products/fuente_vidrio_templado_16400.png", tag: "" },
+  { id: "prensa-francesa-hudson", name: "Prensa francesa Hudson", description: "Disfrutá un café con cuerpo preparado con prensa francesa.", categories: ["Café"], price: 28000, image: "products/hudson_prensa_francesa_28000.png", tag: "" },
   { id: "mate-acero", name: "Mate de acero", description: "Un compañero resistente para tu ritual de todos los días.", categories: ["Mate y Té"], price: 16000, image: "products/mate_acero_16000.png", tag: "" },
   { id: "mate-discovery", name: "Mate Discovery", description: "Un mate resistente y cómodo para todos los días.", categories: ["Mate y Té"], price: 24000, image: "products/mate_discovery_24000.png", tag: "" },
   { id: "molde-pastelero", name: "Molde pastelero", description: "Para tartas caseras, cheesecakes, bizcochuelos y más.", categories: ["Repostería"], price: 11000, image: "products/molde_pastelero_11000.png", tag: "" },
   { id: "molinillo-cafe", name: "Molinillo de café", description: "Moler granos en el momento te asegura disfrutar un café más fresco y aromático.", categories: ["Café"], price: 18600, image: "products/molinillo_cafe_18600.png", tag: "" },
   { id: "molinillo-pimienta", name: "Molinillo de pimienta", description: "Sumá pimienta recién molida a tus platos favoritos.", categories: ["Cocina"], price: 14000, image: "products/molinillo_de_pimienta_14000.png", tag: "" },
+  { id: "nespresso-aeroccino", name: "Espumador Nespresso Aeroccino", description: "Prepará espuma de leche cremosa para tus cafés favoritos.", categories: ["Café"], price: 164000, image: "products/nespresso_aeroccino_164000.png", tag: "" },
   { id: "tamizador", name: "Tamizador", description: "Para tamizar la harina y el cacao y así lograr una consistencia correcta.", categories: ["Repostería"], price: 12000, image: "products/tamizador_12000.png", tag: "ESENCIAL" },
   { id: "tazon-ceramica", name: "Tazón de cerámica", description: "Tu taza bien grande para un café con leche o un verdadero té.", categories: ["Café", "Mate y Té"], price: 8400, image: "products/tazon_ceramica_8400.png", tag: "" },
   { id: "tetera-vidrio", name: "Tetera de vidrio", description: "Prepará y serví tus infusiones con un toque especial.", categories: ["Mate y Té"], price: 18000, image: "products/tetera_vidrio_18000.png", tag: "" },
