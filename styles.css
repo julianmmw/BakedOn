@@ -149,6 +149,7 @@ h1 em, h2 em { color: var(--orange); font-weight: 500; }
 .quantity-control span { font-size: 11px; }
 .cart-line-total { align-self: start; margin-top: 2px; font-size: 11px; font-weight: 600; white-space: nowrap; }
 .cart-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--muted); }
+.cart-empty[hidden] { display: none; }
 .cart-empty > span { color: var(--orange); font-size: 31px; }
 .cart-empty p { margin: 12px 0; font-family: var(--serif); font-size: 17px; }
 .cart-empty button { border: 0; background: none; cursor: pointer; }
