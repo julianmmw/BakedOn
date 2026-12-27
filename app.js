@@ -25,19 +25,19 @@ const PRODUCTS = [
   { id: "sarten-hierro", name: "Sartén de hierro", description: "Retiene el calor para cocinar y servir tus platos favoritos.", categories: ["Cocina"], price: 16800, image: "products/sarten_hierro_16800.png", tag: "" },
   { id: "taza-doble-vidrio", name: "Taza de doble vidrio", description: "Diseñada para disfrutar tus bebidas calientes por más tiempo.", categories: ["Café"], price: 6400, image: "products/taza_doble_vidrio_6400.png", tag: "" },
   { id: "taza-vidrio-tango", name: "Taza de vidrio Café Tango", description: "Una taza de diseño para servir el café espresso ideal.", categories: ["Café"], price: 4800, image: "products/taza_vidrio_cafe_tango_4800.png", tag: "" },
-  { id: "taza-plato-tango", name: "Taza y plato de vidrio Café Tango", description: "Un set de taza y platito de diseño para un café preciso.", categories: ["Café"], price: 6800, image: "products/taza_y_plato_vidrio_cafe_tango_6800.png", tag: "" },
+  { id: "taza-plato-tango", name: "Taza y plato de vidrio Café Tango", description: "Un set de taza y platito de diseño para café espresso.", categories: ["Café"], price: 6800, image: "products/taza_y_plato_vidrio_cafe_tango_6800.png", tag: "" },
   { id: "termo-cebador", name: "Termo cebador de 1 litro", description: "Mantené el agua caliente a mano para preparar infusiones o cebar mate.", categories: ["Mate y Té"], price: 28200, image: "products/termo_cebador_litro_28200.png", tag: "" }
 ];
 
 const COMBOS = [
   { id: "combo-01", name: "Una pausa en buena compañía", price: 34000, image: "products/tazon_ceramica_8400.png" },
-  { id: "combo-02", name: "Un ritual de café para regalar", price: 42000, image: "products/taza_y_plato_vidrio_cafe_tango_6800.png" },
-  { id: "combo-03", name: "Un set para el café de todos los días", price: 32000, image: "products/taza_doble_vidrio_6400.png" },
+  { id: "combo-02", name: "Set de café espresso Tango", price: 42000, image: "products/taza_y_plato_vidrio_cafe_tango_6800.png" },
+  { id: "combo-03", name: "Para el café de todos los días", price: 32000, image: "products/taza_doble_vidrio_6400.png" },
   { id: "combo-04", name: "Todo listo para hornear", price: 44000, image: "products/fuente_vidrio_templado_16400.png" },
-  { id: "combo-05", name: "Un mate bien preparado", price: 40000, image: "products/mate_acero_16000.png" },
-  { id: "combo-06", name: "Un café con leche perfecto", price: 54000, image: "products/cafetera_italiana_34000.png" },
+  { id: "combo-05", name: "Un mate resistente y seguro", price: 40000, image: "products/mate_acero_16000.png" },
+  { id: "combo-06", name: "El café con leche perfecto", price: 54000, image: "products/cafetera_italiana_34000.png" },
   { id: "combo-07", name: "Prensa y jarra para filtrar, espumar y servir", price: 36000, image: "products/cafetera_francesa_16000.png" },
-  { id: "combo-08", name: "Para cocinar con buen sabor", price: 28400, image: "products/sarten_hierro_16800.png" }
+  { id: "combo-08", name: "Los elementos clave para tus desayunos o almuerzos", price: 28400, image: "products/sarten_hierro_16800.png" }
 ];
 
 const WHATSAPP_NUMBER = "541141590433";
